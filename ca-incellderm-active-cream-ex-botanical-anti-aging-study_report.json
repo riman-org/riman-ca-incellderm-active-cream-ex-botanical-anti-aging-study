@@ -858,5 +858,9 @@
       ],
       "conclusion": "Cette étude confirme que la Dermatology Active Cream EX de RIMAN Skincare tient avec succès sa promesse en tant qu'alternative botanique haute efficacité et faible sensibilité au rétinol sur le marché canadien. Avec un score moyen de satisfaction composite de 3,77 et une concordance exceptionnelle pour les bénéfices anti-âge pilotés par les peptides (92,5% Top-2-Box), le produit démontre une viabilité technique solide. Cependant, la pénétration du marché est actuellement limitée par une faible reconnaissance de marque et une sensibilité au prix, en particulier parmi les segments à revenus moyens. L'impératif stratégique réside dans l'amplification des endossements dermatologiques et du contenu éducatif spécifique aux brevets pour combler le déficit de confiance. En tirant parti des taux de satisfaction élevés parmi les professionnels B2B et les démographies aisées, RIMAN peut établir une présence dans le secteur des soins de la peau thérapeutiques de luxe. Un accent continu sur la messagerie adaptative au microclimat et l'optimisation de la texture pour divers types de peau sera essentiel pour faire évoluer le NPS au-delà de la majorité passive actuelle vers un plaidoyer actif."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
